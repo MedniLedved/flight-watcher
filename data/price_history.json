@@ -13913,9 +13913,16 @@
         "price": 1790.0,
         "return_date": "2026-12-31",
         "source": "googleflights"
+      },
+      {
+        "date": "2026-12-16",
+        "depart_date": "2026-12-17",
+        "price": 2007.0,
+        "return_date": "2026-12-31",
+        "source": "googleflights"
       }
     ],
-    "last_price": 1790.0,
+    "last_price": 2007.0,
     "last_seen": "2026-12-16"
   },
   "NUE-KIX-HND-openjaw": {
@@ -15074,7 +15081,7 @@
       "2026-08-19": 180,
       "2026-09-19": 180,
       "2026-10-19": 186,
-      "2026-11-19": 156
+      "2026-11-19": 162
     },
     "flightlabs_requests_total": 50,
     "quota": {
@@ -15085,7 +15092,7 @@
         "reset_at": "2026-07-09T12:50:50.224190"
       }
     },
-    "scan_count": 187,
+    "scan_count": 188,
     "serpapi_requests": {
       "2026-06": 250,
       "2026-07": 55,
@@ -15105,17 +15112,17 @@
     "source_efficiency": {
       "flightlabs": {
         "last_run": "2026-12-16",
-        "runs": 187,
+        "runs": 188,
         "total_deals": 0,
-        "total_requests": 2233,
+        "total_requests": 2239,
         "total_results": 2
       },
       "googleflights": {
         "last_run": "2026-12-16",
-        "runs": 187,
+        "runs": 188,
         "total_deals": 427,
-        "total_requests": 6666,
-        "total_results": 3462
+        "total_requests": 6678,
+        "total_results": 3463
       },
       "serpapi": {
         "last_run": "2026-10-17",
@@ -15126,16 +15133,16 @@
       },
       "skyscrapper": {
         "last_run": "2026-12-16",
-        "runs": 187,
+        "runs": 188,
         "total_deals": 0,
         "total_requests": 0,
         "total_results": 0
       },
       "travelpayouts": {
         "last_run": "2026-12-16",
-        "runs": 187,
+        "runs": 188,
         "total_deals": 22,
-        "total_requests": 7480,
+        "total_requests": 7520,
         "total_results": 26
       }
     }
